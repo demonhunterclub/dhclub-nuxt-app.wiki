@@ -1,0 +1,3 @@
+# # 火宫殿旅遊景點 - 中華廚藝競技場 ，頂級臭豆腐名滿天下 
+湖南長沙火宫殿特色，三教九流街邊小吃中華廚藝鬥一番。
+楚國火神習俗火宫殿1577年興建，清朝道光6年 1826年重修。火宮殿有火神廟、財神廟、彌陀閣、普慈閣建築，面積六千餘平方米。1938年史稱『文夕大火』一場長沙大火殿宇焚毁殆盡難以辨認，1941年重修僅恢復火神廟堂，當時因便利工人聚居在廢墟搭棚屋，商店小販、龍蛇混雜聚居，來自北京和南京經營餐飲商家和風味小吃形成市集人氣美食，到了1956年開始有公私營機構進駐成立火宮殿許多老字號。![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxX356r3mF-Q6XDyaCfm3mu6UjkxUWfyZROhsgm7sjOkTz88uYVxLxaZIF1X2hzrHtSzY09QZOTTMzAgohezc7ypULf1-IvrcMbhkURuwyH7OWL97dkCuwLQ_ITnWzXDMF3WZDriK15v7uYX7G7EcNrCbyXfhNl9B9geOGhx-ieKHM_xjNJTs7p3eBQg/w640-h382/%E7%81%AB%E5%AE%AE%E6%AE%BF.png)
